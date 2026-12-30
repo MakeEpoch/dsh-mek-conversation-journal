@@ -1,6 +1,6 @@
 {
   "name": "dsh-mek-conversation-journal",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "DSH 与 Codex 对话日报、知识库和 Notion 同步",
   "type": "module",
   "main": "./host/index.js",
@@ -20,7 +20,7 @@
   ],
   "engines": {
     "node": ">=22.16",
-    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.4.0-rc.2 <0.5.0-0"
   },
   "dsh": {
     "bundle": {
